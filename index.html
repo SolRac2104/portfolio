@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Carlos Medina – Solution Architect & Backend Developer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Carlos Medina, Solution Architect, Backend Developer, Cloud & DevOps Engineer.">
+  <style>
+    :root {
+      --bg: #050509;
+      --bg-alt: #0d0d15;
+      --card: #141424;
+      --primary: #00b7ff;
+      --primary-soft: #0095cc;
+      --text: #f5f5f5;
+      --muted: #b0b0c0;
+      --accent: #7b61ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #101020 0, #050509 55%);
+      color: var(--text);
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    header {
+      padding: 60px 20px 30px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.6rem;
+      margin: 0 0 10px;
+      color: var(--primary);
+    }
+    header p {
+      margin: 4px 0;
+      color: var(--muted);
+    }
+    .badge {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.1);
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 0 auto 60px;
+      padding: 0 16px;
+    }
+
+    section {
+      margin-top: 40px;
+    }
+    section h2 {
+      font-size: 1.5rem;
+      margin-bottom: 12px;
+      color: var(--primary-soft);
+    }
+    section p {
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+      margin-top: 15px;
+    }
+
+    .card {
+      background: linear-gradient(145deg, var(--card), #101020);
+      border-radius: 14px;
+      padding: 16px 18px;
+      border: 1px solid rgba(255,255,255,0.04);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.55);
+      position: relative;
+      overflow: hidden;
+    }
+    .card h3 {
+      margin: 0 0 6px;
+      font-size: 1.1rem;
+    }
+    .card small {
+      color: var(--muted);
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .card p {
+      margin: 8px 0 10px;
+      font-size: 0.9rem;
+    }
+    .tags {
+      margin: 6px 0 10px;
+    }
+    .tag {
+      display: inline-block;
+      background: rgba(255,255,255,0.03);
+      border-radius: 999px;
+      padding: 3px 8px;
+      margin: 2px 4px 0 0;
+      font-size: 0.7rem;
+      color: var(--muted);
+      border: 1px solid rgba(255,255,255,0.04);
+    }
+    .links {
+      font-size: 0.85rem;
+      margin-top: 4px;
+    }
+    .links a {
+      margin-right: 10px;
+      white-space: nowrap;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
+    }
+    .pill {
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.03);
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .contact {
+      background: rgba(0,0,0,0.35);
+      border-radius: 14px;
+      padding: 16px 18px;
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px 10px 30px;
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+
+    @media (max-width: 600px) {
+      header { padding-top: 40px; }
+      header h1 { font-size: 2.1rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Carlos Medina</h1>
+  <p>Solution Architect • Backend Developer • Cloud &amp; DevOps Engineer</p>
+  <p>Designing scalable architectures · Building secure APIs · Automating deployments</p>
+  <div class="badge">Available for remote roles & technical interviews</div>
+</header>
+
+<main>
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>🧩 About</h2>
+    <p>
+      Solution Architect and Backend Developer with experience in high-availability systems,
+      cloud migrations (AWS, Azure, GCP), CI/CD pipelines and security.
+      I enjoy designing clean architectures, building APIs that actually ship to production,
+      and automating everything that can be automated.
+    </p>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h2>🚀 Featured Projects</h2>
+    <p>Selection of practical projects aligned with architecture, backend, DevOps and cloud.</p>
+
+    <div class="grid">
+      <!-- Project 1 -->
+      <article class="card">
+        <small>Backend · Security · Docker</small>
+        <h3>Product API – PHP + JWT + Docker</h3>
+        <p>
+          REST API for product management with JWT authentication, clean modular architecture
+          (controllers, services, models) and Dockerized environment. Includes MySQL integration
+          and Postman collections for testing.
+        </p>
+        <div class="tags">
+          <span class="tag">PHP 8</span>
+          <span class="tag">JWT</span>
+          <span class="tag">MySQL</span>
+          <span class="tag">Docker</span>
+        </div>
+        <div class="links">
+          <!-- Reemplaza # por el enlace real a tu repo -->
+          <a href="#" target="_blank">🔗 GitHub Repo</a>
+          <a href="#" target="_blank">📘 Documentation</a>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="card">
+        <small>Observability · DevOps</small>
+        <h3>Monitoring System – ELK Stack + Docker</h3>
+        <p>
+          Centralized logging platform using Elasticsearch, Logstash and Kibana, with a Python
+          service that generates structured logs in real time. Shows skills in observability,
+          troubleshooting and infrastructure-as-code with Docker Compose.
+        </p>
+        <div class="tags">
+          <span class="tag">Elasticsearch</span>
+          <span class="tag">Logstash</span>
+          <span class="tag">Kibana</span>
+          <span class="tag">Docker Compose</span>
+          <span class="tag">Python</span>
+        </div>
+        <div class="links">
+          <a href="#" target="_blank">🔗 GitHub Repo</a>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="card">
+        <small>CI/CD · Automation</small>
+        <h3>CI/CD Pipeline – GitHub Actions + Docker</h3>
+        <p>
+          Full CI/CD workflow that runs tests, builds and pushes Docker images to Docker Hub.
+          Designed as a production-ready pipeline demonstrating modern DevOps practices,
+          quality gates and automated delivery.
+        </p>
+        <div class="tags">
+          <span class="tag">GitHub Actions</span>
+          <span class="tag">CI/CD</span>
+          <span class="tag">Docker</span>
+          <span class="tag">Pytest</span>
+        </div>
+        <div class="links">
+          <a href="#" target="_blank">🔗 GitHub Repo</a>
+          <!-- Puedes enlazar también el repo conteniendo el workflow en uso -->
+        </div>
+      </article>
+
+      <!-- Project 4 -->
+      <article class="card">
+        <small>Cloud · Serverless</small>
+        <h3>Serverless Product API – AWS Lambda + API Gateway</h3>
+        <p>
+          Fully serverless products API using AWS Lambda, API Gateway and DynamoDB
+          (on-demand). Deployed via AWS SAM template, showcasing cloud-native design,
+          pay-per-request model and minimal operational overhead.
+        </p>
+        <div class="tags">
+          <span class="tag">AWS Lambda</span>
+          <span class="tag">API Gateway</span>
+          <span class="tag">DynamoDB</span>
+          <span class="tag">AWS SAM</span>
+        </div>
+        <div class="links">
+          <a href="#" target="_blank">🔗 GitHub Repo</a>
+          <a href="#" target="_blank">📘 Cloud Template (SAM)</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- STACK -->
+  <section id="stack">
+    <h2>🛠 Tech Stack</h2>
+    <div class="pill-row">
+      <span class="pill"><strong>Backend:</strong> PHP, Python, Java, C#, .NET</span>
+      <span class="pill"><strong>Cloud:</strong> AWS, Azure, GCP</span>
+      <span class="pill"><strong>DevOps:</strong> Docker, GitHub Actions, CI/CD</span>
+      <span class="pill"><strong>Data:</strong> MySQL, PostgreSQL, DynamoDB</span>
+      <span class="pill"><strong>Security:</strong> JWT, OWASP mindset, Linux</span>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>📬 Contact</h2>
+    <div class="contact">
+      <p>If you want to discuss solutions, architectures or roles, you can reach me at:</p>
+      <p><strong>Email:</strong> <a href="mailto:medinacmg15@gmail.com">medinacmg15@gmail.com</a></p>
+      <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/carlos-medina-goyo-82219b24b" target="_blank">linkedin.com/in/carlos-medina-goyo-82219b24b</a></p>
+      <!-- Reemplaza por tu URL real de GitHub -->
+      <p><strong>GitHub:</strong> <a href="#" target="_blank">github.com/&lt;your-user&gt;</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © 2025 Carlos Medina – Portfolio · Designed for real-world systems, not for tutorials.
+</footer>
+
+</body>
+</html>
